@@ -1,0 +1,4 @@
+# vibe
+
+Mistral hackathon project.
+
